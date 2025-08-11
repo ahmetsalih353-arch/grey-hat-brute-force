@@ -1,0 +1,35 @@
+# 🔐 Brute Force Testi | Brute Force Testing
+
+Bu belge, izole VM ortamında gerçekleştirilen brute force saldırı simülasyonunu ve gözlemlerini içerir. Amaç; zayıf parola güvenliğini test etmek ve sistemin yanıt davranışlarını analiz etmektir.
+
+This document contains a brute force attack simulation and observations performed in an isolated VM environment. The goal is to test weak password security and analyze system response behaviors.
+
+---
+
+## ⚙️ Test Ortamı | Test Environment
+
+- VM: Arch tabanlı izole sistem
+- Araçlar: `Hydra`, `John the Ripper`
+- Hedef: SSH login, basit parola dizisi
+
+---
+
+## 📊 Gözlemler | Observations
+
+- 1000+ deneme sonrası sistem geçici olarak erişimi kısıtladı  
+- Log dosyalarında `Failed password` uyarıları gözlendi  
+- Güçlü parola kullanımı brute force etkisini minimize etti
+
+---
+
+## 🛡️ Etik Uyarı | Ethical Disclaimer
+
+Bu test yalnızca eğitim ve belgeleme amaçlıdır. Gerçek sistemlere izinsiz brute force saldırısı kesinlikle önerilmez.  
+This test is for educational and documentation purposes only. Unauthorized brute force attacks on real systems are strictly discouraged.
+
+---
+
+## 📌 Yazar | Author
+
+**Ahmet Salih** – VM kurulumları ve etik siber güvenlik testleriyle ilgilenen bağımsız teknik üretici.  
+Independent technical maker focused on VM setups and ethical cybersecurity testing.
